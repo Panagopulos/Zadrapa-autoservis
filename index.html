@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AutoEdge — Professional car servicing, diagnostics, and repair. Trusted by thousands of drivers." />
+  <title>Autoservis Zádrapa - rodinný autoservis nedaleko centra Ostravy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header class="nav-wrapper" id="navbar" role="banner">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#hero" class="nav-logo" aria-label="AutoEdge home">
+        <span class="logo-icon" aria-hidden="true">⬡</span>
+        AUTO<span class="logo-accent">ZÁDRAPA</span>
+      </a>
+
+      <ul class="nav-links" role="list" id="navLinks">
+        <li><a href="#services" class="nav-link">Služby</a></li>
+        <li><a href="#about" class="nav-link">O nás</a></li>
+        <li><a href="#pricing" class="nav-link">Ceník</a></li>
+        <li><a href="#contact" class="nav-link">Kontakt</a></li>
+      </ul>
+
+      <a href="tel:+15550001234" class="btn btn-nav" aria-label="Call us now">Objednat se</a>
+
+      <button class="nav-toggle" id="navToggle" aria-controls="navLinks" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero" aria-label="Hero">
+      <div class="hero-bg" aria-hidden="true">
+      <!-- Responsive background image -->
+        <picture class="hero-media">
+          <source srcset="/assets/images/hero/bg-1920.webp" media="(min-width: 1200px)">
+          <source srcset="/assets/images/hero/bg-1280.webp" media="(min-width: 768px)">
+           <source srcset="/assets/images/hero/bg-768.webp" media="(min-width: 480px)">
+          <img src="/assets/images/hero/bg-480.webp" alt="" loading="eager" />
+        </picture>
+         <!-- Design overlays -->
+        <div class="hero-grid"></div>
+        <div class="hero-glow"></div>
+        <div class="hero-stripes"></div>
+      </div>
+
+      <div class="container hero-content">
+        <p class="hero-eyebrow" data-reveal>Certifikovaný auto specialista</p>
+        <h1 class="hero-headline" data-reveal>
+          Vaše auto si zaslouží<br />
+          <span class="text-accent">Ruce expertu.</span>
+        </h1>
+        <p class="hero-sub" data-reveal>
+          Od běžné údržby až po kompletní generální opravy motoru — Auto Zádrapa poskytuje precizní servis s transparentními cenami a zárukou bez zbytečných komplikací.
+        </p>
+        <div class="hero-ctas" data-reveal>
+          <a href="#contact" class="btn btn-primary">Objednejte si službu</a>
+          <a href="#services" class="btn btn-ghost">Naše služby</a>
+        </div>
+        <div class="hero-stats" data-reveal>
+          <div class="stat">
+            <span class="stat-num">12000+</span>
+            <span class="stat-label">Servisovaných aut</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat">
+            <span class="stat-num">18let</span>
+            <span class="stat-label">Zkušeností</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat">
+            <span class="stat-num">4.8★</span>
+            <span class="stat-label">Hodnocení</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-scroll-hint" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ===== SERVICES ===== -->
+    <section class="services section-light" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Co děláme</p>
+          <h2 class="section-title" id="services-heading">Kompletní starost o auto,<br /><span class="text-accent">Pod jednou střechou</span></h2>
+        </div>
+
+        <div class="services-grid">
+
+          <article class="service-card" tabindex="0">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="24" cy="24" r="10" stroke="currentColor" stroke-width="2.5"/><path d="M24 4v6M24 38v6M44 24h-6M10 24H4M37.9 10.1l-4.24 4.24M14.34 33.66l-4.24 4.24M37.9 37.9l-4.24-4.24M14.34 14.34l-4.24-4.24" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+            </div>
+            <h3 class="card-title">Kompletní diagnostika</h3>
+            <p class="card-text">Nejmodernější OBD-II skenování a počítačová diagnostika pro přesné odhalení každého problému.</p>
+            <span class="card-tag">Nejoblíbenější</span>
+          </article>
+
+          <article class="service-card" tabindex="0">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M16 12h16M8 24h32M12 36h24" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M24 6v36" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="3 3"/></svg>
+            </div>
+            <h3 class="card-title">Olej &amp; Výměna kapalin</h3>
+            <p class="card-text">Plánované výměny oleje a doplňování brzdové kapaliny, chladicí kapaliny a převodového oleje s použitím kvalitních produktů.</p>
+          </article>
+
+          <article class="service-card" tabindex="0">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="14" cy="34" r="8" stroke="currentColor" stroke-width="2.5"/><circle cx="34" cy="34" r="8" stroke="currentColor" stroke-width="2.5"/><path d="M6 34V18l8-8h20l8 8v8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 18h20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+            </div>
+            <h3 class="card-title">Brzdové systémy</h3>
+            <p class="card-text">Kontrola brzdových destiček, kotoučů, třmenů a brzdového vedení — aby váš brzdný výkon zůstal ostrý a bezpečný.</p>
+          </article>
+
+          <article class="service-card" tabindex="0">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="10" y="14" width="28" height="20" rx="3" stroke="currentColor" stroke-width="2.5"/><path d="M18 14V10M30 14V10" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M10 22h28" stroke="currentColor" stroke-width="2.5"/><circle cx="18" cy="28" r="2" fill="currentColor"/><circle cx="24" cy="28" r="2" fill="currentColor"/><circle cx="30" cy="28" r="2" fill="currentColor"/></svg>
+            </div>
+            <h3 class="card-title">Opravy motoru</h3>
+            <p class="card-text">Od drobných seřízení až po kompletní generální opravy — naši certifikovaní mechanici zvládnou veškeré práce na motoru.</p>
+          </article>
+
+          <article class="service-card" tabindex="0">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="24" cy="32" r="10" stroke="currentColor" stroke-width="2.5"/><circle cx="24" cy="32" r="4" stroke="currentColor" stroke-width="2.5"/><path d="M24 12v8M12 20l5.6 5.6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+            </div>
+            <h3 class="card-title">Podvozek &amp; Pneumatiky</h3>
+            <p class="card-text">Geometrie kol, vyvážení, kontrola tlumičů a montáž pneumatik pro plynulejší a pohodlnější jízdu.</p>
+          </article>
+
+          <article class="service-card" tabindex="0">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M14 8l-6 16h32L34 8H14z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M8 24v16h32V24" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M20 40v-8h8v8" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M24 16v6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+            </div>
+            <h3 class="card-title">Klimatizace &amp; Elektronika</h3>
+            <p class="card-text">Doplnění klimatizace, opravy závad elektroinstalace, výměna baterie a kompletní kontrola elektrického systému.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="about section-dark" id="about" aria-labelledby="about-heading">
+      <div class="container about-inner">
+        <div class="about-visual" aria-hidden="true">
+          <div class="about-img-wrap">
+            <div class="about-img-placeholder">
+               <picture>
+                <source srcset="/assets/images/about/mechanic-1200x900.webp" media="(min-width: 1200px)">
+                <source srcset="/assets/images/about/mechanic-800x600.webp" media="(min-width: 768px)">
+                <img src="/assets/images/about/mechanic-600x450.webp"
+                    alt="Zkušený mechanik při práci – Auto Zádrapa"
+                    loading="lazy">
+              </picture>
+            </div>
+            <div class="about-badge">
+              <span class="badge-num">18</span>
+              <span class="badge-label">Let kvality</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-copy">
+          <p class="section-eyebrow">Náš příběh</p>
+          <h2 class="section-title" id="about-heading">Postaveno na důvěře,<br /><span class="text-accent">Řízeno vášní</span></h2>
+          <p class="about-text">Auto Zádrapa byl založen v roce 2007 jako rodinný autoservis v Ostravě s jasnou myšlenkou: každý zákazník si zaslouží poctivou práci za férovou cenu. Začínali jsme v malém zázemí a postupně jsme si vybudovali pověst spolehlivého servisu, kde je kvalita práce vždy na prvním místě.</p>
+          <p class="about-text">Průběžně investujeme do kvalitního vybavení a moderní diagnostiky, abychom mohli držet krok s vývojem automobilové techniky a poskytovat vám spolehlivý servis pro různé typy vozidel.</p>
+          <ul class="about-list" role="list">
+            <li>✔ Zkušení a kvalifikovaní mechanici</li>
+            <li>✔ Rychlost objednání</li>
+            <li>✔ Pro Klientský přístup</li>
+            <li>✔ Rychlost práce</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary">Spojte se s námí</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PRICING ===== -->
+    <section class="pricing section-light" id="pricing" aria-labelledby="pricing-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Transparentní ceník</p>
+          <h2 class="section-title" id="pricing-heading">Balíčky služeb<br /><span class="text-accent">Žádné skryté poplatky</span></h2>
+        </div>
+
+        <div class="pricing-grid">
+
+          <article class="pricing-card" tabindex="0">
+            <div class="pricing-tier">Základní balíček</div>
+            <div class="pricing-price">
+              <span class="price-from">od</span>
+              <span class="price-amount">2999 Kč</span>
+            </div>
+            <p class="pricing-desc">Perfektní pro pravidelné údržby a klid na duší.</p>
+            <ul class="pricing-features" role="list">
+              <li>Motorový olej &amp; výměna filtrů</li>
+              <li>Tlak v pneumatikách &amp; kontrola výšky pneumatik</li>
+              <li>Test života baterie</li>
+              <li>Kontrola světel a čistících prvků</li>
+              <li>20-bodová kontrola bezpečnosti</li>
+            </ul>
+            <a href="#contact" class="btn btn-ghost-dark">Objednat Essential</a>
+          </article>
+
+          <article class="pricing-card pricing-card--featured" tabindex="0">
+            <div class="pricing-badge-wrap" aria-label="Most popular">Nejoblíbenější</div>
+            <div class="pricing-tier">Advanced</div>
+            <div class="pricing-price">
+              <span class="price-from">od</span>
+              <span class="price-amount">3999 Kč</span>
+            </div>
+            <p class="pricing-desc">Komplexní péče pro vozidla s vysokým počtem najetých kilometrů.</p>
+            <ul class="pricing-features" role="list">
+              <li>Všechno v Essential</li>
+              <li>Kontrola brzdových destiček a disků</li>
+              <li>Výměna vzduchového a kabinového filtru</li>
+              <li>Doplňování kapalin (všechny)</li>
+              <li>Plná diagnostika OBD-II</li>
+              <li>Kontrola vyrovnání kol</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary">Objednat Advanced</a>
+          </article>
+
+          <article class="pricing-card" tabindex="0">
+            <div class="pricing-tier">Elite</div>
+            <div class="pricing-price">
+              <span class="price-from">od</span>
+              <span class="price-amount">5999 Kč</span>
+            </div>
+            <p class="pricing-desc">The full works — treat your car right.</p>
+            <ul class="pricing-features" role="list">
+              <li>Všechno v Advanced</li>
+              <li>Výměna zapalovacích svíček</li>
+              <li>Kontrola řetězu a časování</li>
+              <li>Hluboká kontrola věšení</li>
+              <li>Údržba klimatizace</li>
+              <li>Čištění motoru parou</li>
+              <li>Prioritní rezervace</li>
+            </ul>
+            <a href="#contact" class="btn btn-ghost-dark">Objednat Elite</a>
+          </article>
+
+        </div>
+
+        <p class="pricing-note">Všechny ceny jsou orientační. Finální odhad bude poskytnut po kontrole vozidla. Přijímáme platby kartou, hotovostí a bezúročnými financemi.</p>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact section-dark" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-inner">
+
+        <div class="contact-info">
+          <p class="section-eyebrow">Spojte se s námi</p>
+          <h2 class="section-title" id="contact-heading">Objednejte si službu<br /><span class="text-accent">Dnes</span></h2>
+          <p class="contact-sub">Vyplňte formulář a my vás kontaktujeme během 2 hodin během pracovní doby.</p>
+
+          <address class="contact-details">
+            <div class="detail-row">
+              <span class="detail-icon" aria-hidden="true">📍</span>
+              <div>
+                <strong>Adresa</strong>
+                <span>Čujkovova 407/5, Zábřeh, Ostrava 70030 </span>
+              </div>
+            </div>
+            <div class="detail-row">
+              <span class="detail-icon" aria-hidden="true">📞</span>
+              <div>
+                <strong>Phone</strong>
+                <a href="tel:+420777777777">+420 777 777 777</a>
+              </div>
+            </div>
+            <div class="detail-row">
+              <span class="detail-icon" aria-hidden="true">✉️</span>
+              <div>
+                <strong>Email</strong>
+                <a href="mailto:petrnovak@gmail.com">petrnovak@gmail.com</a>
+              </div>
+            </div>
+          </address>
+        </div>
+
+        <div class="contact-form-wrap">
+          <form class="contact-form" id="contactForm" novalidate aria-label="Service booking form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fname">Křestní jméno <span aria-hidden="true">*</span></label>
+                <input type="text" id="fname" name="fname" placeholder="Jan" required autocomplete="given-name" />
+              </div>
+              <div class="form-group">
+                <label for="lname">Příjmení <span aria-hidden="true">*</span></label>
+                <input type="text" id="lname" name="lname" placeholder="Novák" required autocomplete="family-name" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email <span aria-hidden="true">*</span></label>
+              <input type="email" id="email" name="email" placeholder="jan.novak@gmail.com" required autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label for="phone">Telefonní číslo</label>
+              <input type="tel" id="phone" name="phone" placeholder="+420 777 777 777" autocomplete="tel" />
+            </div>
+            <div class="form-group">
+              <label for="service">Vybraná služba <span aria-hidden="true">*</span></label>
+              <select id="service" name="service" required>
+                <option value="" disabled selected>Zvolte službu…</option>
+                <option value="diagnostics">Plná diagnostika</option>
+                <option value="oil">Olej &amp; kapaliny</option>
+                <option value="brakes">Brzdový systém</option>
+                <option value="engine">Motorová oprava</option>
+                <option value="suspension">Tlumiče &amp; pneumatiky</option>
+                <option value="electrics">Klimatizace &amp; elektrické systémy</option>
+                <option value="package-essential">Základní balíček</option>
+                <option value="package-advanced">Pokročilý balíček</option>
+                <option value="package-elite">Elite Package</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Doplňkové poznámky</label>
+              <textarea id="message" name="message" rows="4" placeholder="Přidejte další informace o vozidle nebo specifických potížích..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Odeslat žádost o rezervaci</button>
+            <div class="form-success" id="formSuccess" role="alert" aria-live="polite" hidden>
+              ✅ Díky! Budeme vás kontaktovat během 2 hodin.
+            </div>
+          </form>
+        </div>
+
+      </div>
+
+      <!-- Map placeholder -->
+      <div class="map-section container">
+        <div class="map-placeholder" role="img" aria-label="Map showing AutoEdge location at 142 Industrial Drive, Maplewood, CA">
+          <iframe
+            width="100%"
+            height="450"
+            src="https://maps.google.com/maps?q=49.835758,18.264713&z=17&output=embed"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-inner">
+
+      <div class="footer-brand">
+        <a href="#hero" class="nav-logo footer-logo" aria-label="AutoEdge home">
+          <span class="logo-icon" aria-hidden="true">⬡</span>
+          AUTO<span class="logo-accent">ZÁDRAPA</span>
+        </a>
+        <p class="footer-tagline">Precision. Honesty. Performance.</p>
+        <div class="footer-social" role="list" aria-label="Social media links">
+          <a href="#" role="listitem" aria-label="Facebook" class="social-link">f</a>
+          <a href="#" role="listitem" aria-label="Instagram" class="social-link">in</a>
+          <a href="#" role="listitem" aria-label="Twitter/X" class="social-link">𝕏</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Quick Links</h3>
+        <ul class="footer-links" role="list">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#contact">Book a Service</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Opening Hours</h3>
+        <table class="hours-table" aria-label="Opening hours">
+          <tbody>
+            <tr><td>Po – Pá</td><td>8:00 – 17:00</td></tr>
+            <tr><td>Saturday</td><td>Zavřeno</td></tr>
+            <tr><td>Sunday</td><td><span >Zavřeno</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Contact</h3>
+        <address class="footer-contact">
+          <p><a href="tel:+15550001234">+420 123 456 789</a></p>
+          <p><a href="mailto:hello@autoedge.com">hello@autoedge.com</a></p>
+          <p>Auto Zádrapa, Ulice 123, Ostrava</p>
+        </address>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom container">
+      <p>&copy; <span id="year"></span> AutoEdge. All rights reserved.</p>
+      <p>
+        <a href="#">Privacy Policy</a> &nbsp;·&nbsp; <a href="#">Terms of Service</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
