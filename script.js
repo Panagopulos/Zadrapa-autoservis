@@ -25,36 +25,93 @@ const qsa = (sel, ctx = document) => [...ctx.querySelectorAll(sel)];
 
 /* ── Mobile menu toggle ─────────────────────────────────────── */
 (function initMobileMenu() {
-  const toggle   = qs('#navToggle');
-  const navLinks = qs('#navLinks');
-  if (!toggle || !navLinks) return;
+  const toggle = qs('#navToggle');
+  let nav = qs('#navLinks');
+  if (!toggle || !nav) return;
+
+  // Accessibility defaults
+  nav.setAttribute('aria-hidden', 'true');
+  toggle.setAttribute('aria-expanded', 'false');
+
+  // Fix for mobile viewport height (address bar) — JS sets --vh on :root
+  const setVh = () => document.documentElement.style.setProperty('--vh', `${window.innerHeight * 0.01}px`);
+  setVh();
+  window.addEventListener('resize', setVh, { passive: true });
+
+  let scrollY = 0;
+
+  function openMenu() {
+    // If on small screens and nav is not a direct child of body, temporarily move it
+    const isMobile = window.matchMedia('(max-width: 768px)').matches;
+    if (isMobile && nav.parentElement !== document.body) {
+      // stash original location so we can restore later
+      nav.__origParent = nav.parentElement;
+      nav.__nextSibling = nav.nextElementSibling;
+      document.body.appendChild(nav);
+    }
+
+    scrollY = window.scrollY || window.pageYOffset;
+
+    // Lock page scroll by fixing body and preserving position
+    document.body.style.position = 'fixed';
+    document.body.style.top = `-${scrollY}px`;
+    document.body.style.left = '0';
+    document.body.style.right = '0';
+    document.body.classList.add('menu-open');
+
+    nav.classList.add('open');
+    nav.setAttribute('aria-hidden', 'false');
+    toggle.setAttribute('aria-expanded', 'true');
+
+    // Move focus into the nav
+    const focusTarget = nav.querySelector('a,button,[tabindex]:not([tabindex="-1"])');
+    focusTarget?.focus();
+  }
 
   function closeMenu() {
-    navLinks.classList.remove('open');
+    nav.classList.remove('open');
+    nav.setAttribute('aria-hidden', 'true');
     toggle.setAttribute('aria-expanded', 'false');
+
+    document.body.classList.remove('menu-open');
+    document.body.style.position = '';
+    document.body.style.top = '';
+    document.body.style.left = '';
+    document.body.style.right = '';
+
+    // Restore scroll position
+    window.scrollTo(0, scrollY);
+    toggle.focus();
+
+    // If we previously moved the nav into body, restore it to its original place
+    if (nav.__origParent && nav.parentElement === document.body) {
+      const parent = nav.__origParent;
+      const next = nav.__nextSibling;
+      if (next && next.parentElement === parent) parent.insertBefore(nav, next);
+      else parent.appendChild(nav);
+      delete nav.__origParent;
+      delete nav.__nextSibling;
+    }
   }
 
   toggle.addEventListener('click', () => {
-    const isOpen = navLinks.classList.toggle('open');
-    toggle.setAttribute('aria-expanded', String(isOpen));
+    if (nav.classList.contains('open')) closeMenu();
+    else openMenu();
   });
 
-  // Close on nav link click
-  qsa('.nav-link', navLinks).forEach(link => {
-    link.addEventListener('click', closeMenu);
+  // Close on backdrop (clicking the overlay background)
+  nav.addEventListener('click', (e) => {
+    if (e.target === nav) closeMenu();
   });
 
-  // Close on outside click
-  document.addEventListener('click', (e) => {
-    if (!navLinks.contains(e.target) && !toggle.contains(e.target)) {
-      closeMenu();
-    }
-  });
+  // Close when clicking links inside the nav
+  qsa('a', nav).forEach(a => a.addEventListener('click', closeMenu));
 
   // Close on Escape
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') closeMenu();
+    if (e.key === 'Escape' && nav.classList.contains('open')) closeMenu();
   });
+
 })();
 
 /* ── Hero reveal animation ──────────────────────────────────── */
